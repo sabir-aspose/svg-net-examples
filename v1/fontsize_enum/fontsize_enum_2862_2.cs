@@ -1,0 +1,1 @@
+.SetFontSize(FontSize.Medium)

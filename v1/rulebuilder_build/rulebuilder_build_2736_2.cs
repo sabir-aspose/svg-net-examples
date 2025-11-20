@@ -1,0 +1,1 @@
+svgElement.SetAttribute("style", css);

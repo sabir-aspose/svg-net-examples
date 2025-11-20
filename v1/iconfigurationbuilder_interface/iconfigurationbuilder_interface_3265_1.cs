@@ -1,0 +1,1 @@
+IConfigurationBuilder AddDiagnostics(Action<IDiagnosticsBuilder> configure)

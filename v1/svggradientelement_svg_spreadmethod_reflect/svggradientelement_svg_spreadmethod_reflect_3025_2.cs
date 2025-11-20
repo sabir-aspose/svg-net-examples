@@ -1,0 +1,1 @@
+linearGrad.SpreadMethod.BaseVal = SVGGradientElement.SVG_SPREADMETHOD_REFLECT;

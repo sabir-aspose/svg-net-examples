@@ -1,0 +1,1 @@
+clipPathBuilder.ClipPathUnits(CoordinateUnits.ObjectBoundingBox);

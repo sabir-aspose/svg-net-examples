@@ -1,0 +1,1 @@
+CalcMode = CalcMode.Linear

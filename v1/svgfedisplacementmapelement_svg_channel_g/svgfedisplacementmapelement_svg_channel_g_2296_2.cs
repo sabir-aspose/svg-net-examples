@@ -1,0 +1,1 @@
+.XChannelSelector(SVGFEDisplacementMapElement.SVG_CHANNEL_G)

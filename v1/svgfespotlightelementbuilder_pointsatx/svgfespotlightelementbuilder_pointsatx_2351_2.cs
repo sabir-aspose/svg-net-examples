@@ -1,0 +1,1 @@
+.PointsAtX(100)

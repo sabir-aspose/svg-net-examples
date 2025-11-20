@@ -1,0 +1,1 @@
+UnitType custom = (UnitType)"myCustomUnit";

@@ -1,0 +1,1 @@
+void StrokeAndFill(FillRule rule)

@@ -1,0 +1,1 @@
+MessageHandlerCollection MessageHandlers { get; }

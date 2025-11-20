@@ -1,0 +1,1 @@
+.OnMouseDown("alert('Rectangle clicked!');")

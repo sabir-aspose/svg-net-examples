@@ -1,0 +1,1 @@
+SVGTextPathElementBuilder.Spacing(TextPathSpacing value)

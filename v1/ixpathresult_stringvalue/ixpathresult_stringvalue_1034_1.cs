@@ -1,0 +1,1 @@
+string IXPathResult.StringValue { get; }

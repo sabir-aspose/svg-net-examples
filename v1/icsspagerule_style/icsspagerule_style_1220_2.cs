@@ -1,0 +1,1 @@
+ICSSStyleDeclaration decl = pageRule.Style;

@@ -1,0 +1,1 @@
+SVGAnimatedLengthList xList = textElem.X;

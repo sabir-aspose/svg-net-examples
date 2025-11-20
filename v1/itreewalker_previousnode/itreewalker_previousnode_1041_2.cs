@@ -1,0 +1,1 @@
+Node previous = walker.PreviousNode();

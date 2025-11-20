@@ -1,0 +1,1 @@
+.Type(ComponentTransferType.Linear)

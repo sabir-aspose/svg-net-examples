@@ -1,0 +1,1 @@
+gradient.SpreadMethod(SpreadMethod.Reflect);

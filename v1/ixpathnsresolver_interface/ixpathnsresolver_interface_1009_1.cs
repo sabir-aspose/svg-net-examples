@@ -1,0 +1,1 @@
+string LookupNamespaceURI(string prefix);

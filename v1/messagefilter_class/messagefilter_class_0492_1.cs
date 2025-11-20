@@ -1,0 +1,1 @@
+bool Match(INetworkOperationContext context)

@@ -1,0 +1,1 @@
+Element GetElementById(string elementId);

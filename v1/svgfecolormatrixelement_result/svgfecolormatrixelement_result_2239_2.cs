@@ -1,0 +1,1 @@
+SVGAnimatedString resultName = colorMatrix.Result;

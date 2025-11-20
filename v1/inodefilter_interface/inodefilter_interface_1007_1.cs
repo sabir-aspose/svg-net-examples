@@ -1,0 +1,1 @@
+short AcceptNode(Node n);
