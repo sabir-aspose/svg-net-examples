@@ -1,1 +1,0 @@
-SVGAnimatedTransformList animTransform = clipPath.Transform;

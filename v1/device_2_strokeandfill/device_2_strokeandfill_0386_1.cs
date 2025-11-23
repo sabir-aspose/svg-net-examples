@@ -1,1 +1,0 @@
-void StrokeAndFill(FillRule rule)

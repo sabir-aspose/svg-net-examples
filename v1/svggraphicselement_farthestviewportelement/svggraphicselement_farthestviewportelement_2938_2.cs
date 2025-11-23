@@ -1,1 +1,0 @@
-SVGElement farthestViewport = graphics.FarthestViewportElement;

@@ -1,1 +1,0 @@
-.FontStretch(FontStretch.Condensed);

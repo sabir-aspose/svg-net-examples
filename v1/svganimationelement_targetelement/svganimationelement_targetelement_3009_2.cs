@@ -1,1 +1,0 @@
-SVGElement target = anim.TargetElement;

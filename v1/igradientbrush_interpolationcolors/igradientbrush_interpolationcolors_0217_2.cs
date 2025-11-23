@@ -1,1 +1,0 @@
-linBrush.InterpolationColors = stops;

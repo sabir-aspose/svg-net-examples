@@ -1,1 +1,0 @@
-rect.RemoveAttribute("fill");

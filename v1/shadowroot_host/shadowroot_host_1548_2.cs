@@ -1,1 +1,0 @@
-Element hostFromShadow = shadow.Host;

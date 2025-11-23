@@ -1,1 +1,0 @@
-SVGAnimatedString hrefValue = use.Href;

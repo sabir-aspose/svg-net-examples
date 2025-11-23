@@ -1,1 +1,0 @@
-SVGAnimatedString hrefAnimated = cursor.Href;

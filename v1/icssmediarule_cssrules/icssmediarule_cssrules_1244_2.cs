@@ -1,1 +1,0 @@
-ICSSRuleList innerRules = mediaRule.CSSRules;

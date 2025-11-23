@@ -1,1 +1,0 @@
-.SetEdgeMode(EdgeMode.Duplicate)

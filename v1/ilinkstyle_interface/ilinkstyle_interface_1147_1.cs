@@ -1,1 +1,0 @@
-ISvgStyleSheet Sheet { get; }

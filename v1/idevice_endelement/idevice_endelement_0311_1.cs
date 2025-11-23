@@ -1,1 +1,0 @@
-void EndElement(Element element);

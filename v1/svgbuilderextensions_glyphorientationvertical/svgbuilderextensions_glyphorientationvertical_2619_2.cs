@@ -1,1 +1,0 @@
-.GlyphOrientationVertical(TextOrientation.Rtl)

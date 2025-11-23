@@ -1,1 +1,0 @@
-HttpMethod method = (HttpMethod)"GET";

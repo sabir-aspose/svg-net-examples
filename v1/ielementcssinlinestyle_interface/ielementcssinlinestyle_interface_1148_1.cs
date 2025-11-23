@@ -1,1 +1,0 @@
-ICSSStyleDeclaration Style { get; }

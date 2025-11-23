@@ -1,1 +1,0 @@
-bool different = cssValueA != cssValueB;

@@ -1,1 +1,0 @@
-ResponseMessage Send(RequestMessage message);

@@ -1,1 +1,0 @@
-.Mode(BlendMode.Multiply)

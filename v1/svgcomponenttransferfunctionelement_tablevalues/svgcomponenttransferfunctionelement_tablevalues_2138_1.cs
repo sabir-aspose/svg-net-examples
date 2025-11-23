@@ -1,1 +1,0 @@
-public SVGAnimatedNumberList TableValues { get; }

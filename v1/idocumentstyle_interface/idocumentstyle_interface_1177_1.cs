@@ -1,1 +1,0 @@
-IReadOnlyList<ICSSStyleSheet> StyleSheets { get; }

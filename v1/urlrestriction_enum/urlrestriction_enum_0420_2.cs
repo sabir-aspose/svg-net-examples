@@ -1,1 +1,0 @@
-options.UrlRestriction = UrlRestriction.RootAndSubFolders;

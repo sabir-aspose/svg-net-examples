@@ -1,1 +1,0 @@
-public event DOMEventHandler OnStalled;

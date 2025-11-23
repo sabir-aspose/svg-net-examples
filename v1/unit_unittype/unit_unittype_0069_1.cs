@@ -1,1 +1,0 @@
-public UnitType UnitType { get; }

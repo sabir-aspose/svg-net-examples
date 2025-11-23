@@ -1,1 +1,0 @@
-TRenderingOptions Options { get; }

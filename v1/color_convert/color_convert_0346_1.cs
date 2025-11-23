@@ -1,1 +1,0 @@
-IColorComponents Convert(ColorModel model)

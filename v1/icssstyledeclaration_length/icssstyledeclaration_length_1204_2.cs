@@ -1,1 +1,0 @@
-int propertyCount = decl.Length;

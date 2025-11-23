@@ -1,1 +1,0 @@
-bool equal = valueA == valueB;

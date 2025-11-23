@@ -1,1 +1,0 @@
-public SVGAnimatedNumber X { get; }

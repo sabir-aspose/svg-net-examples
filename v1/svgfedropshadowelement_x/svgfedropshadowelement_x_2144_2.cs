@@ -1,1 +1,0 @@
-SVGAnimatedLength xAnimated = dropShadow.X;
